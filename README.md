@@ -1,4 +1,4 @@
-# CadetAlert
+# PMA Long Course
 
 PMA Long Course aur Lady Cadet Course ki eligibility check, apply process, written test aur ISSB tayyari ka plan — Roman Urdu mein, deadline miss na karein.
 
